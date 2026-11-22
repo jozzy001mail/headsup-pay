@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.ehpk
+server/data/
+.DS_Store
+
+# demo build intermediates (rebuilt by demo/build_video.sh)
+demo/seg*.mp4
+demo/concat.txt
